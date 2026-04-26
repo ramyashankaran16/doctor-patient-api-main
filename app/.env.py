@@ -1,0 +1,1 @@
+DATABASE_URL=sqlite:///./doctor.db
